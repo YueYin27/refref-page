@@ -17,14 +17,11 @@ The dataset is available on Hugging Face:
 If you find RefRef useful for your work, please cite:
 
 ```bibtex
-@misc{yin2025refref,
-  title         = {RefRef: A Dataset and Benchmark for Reconstructing Refractive and Reflective Objects},
-  author        = {Yin, Yue and Tao, Enze and Deng, Weijian and Campbell, Dylan},
-  year          = {2025},
-  eprint        = {2505.05848},
-  archivePrefix = {arXiv},
-  primaryClass  = {cs.CV},
-  url           = {https://arxiv.org/abs/2505.05848}
+@inproceedings{yin2027refref,
+  title     = {RefRef: A Dataset and Benchmark for Reconstructing Refractive and Reflective Objects},
+  author    = {Yin, Yue and Tao, Enze and Deng, Weijian and Campbell, Dylan},
+  booktitle = {Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)},
+  year      = {2027}
 }
 ```
 
